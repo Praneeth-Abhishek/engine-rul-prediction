@@ -1,0 +1,168 @@
+{
+  "model_comparison": [
+    {
+      "dataset": "FD001",
+      "model": "linear",
+      "engines": 100,
+      "rmse": 15.86,
+      "mae": 13.0,
+      "phm_score": 382.2
+    },
+    {
+      "dataset": "FD001",
+      "model": "random_forest",
+      "engines": 100,
+      "rmse": 12.23,
+      "mae": 9.19,
+      "phm_score": 228.1
+    },
+    {
+      "dataset": "FD001",
+      "model": "gradient_boosting",
+      "engines": 100,
+      "rmse": 12.09,
+      "mae": 8.58,
+      "phm_score": 249.1
+    },
+    {
+      "dataset": "FD002",
+      "model": "linear",
+      "engines": 259,
+      "rmse": 16.64,
+      "mae": 13.14,
+      "phm_score": 1294.3
+    },
+    {
+      "dataset": "FD002",
+      "model": "random_forest",
+      "engines": 259,
+      "rmse": 12.97,
+      "mae": 9.43,
+      "phm_score": 777.2
+    },
+    {
+      "dataset": "FD002",
+      "model": "gradient_boosting",
+      "engines": 259,
+      "rmse": 13.39,
+      "mae": 9.51,
+      "phm_score": 872.3
+    },
+    {
+      "dataset": "FD003",
+      "model": "linear",
+      "engines": 100,
+      "rmse": 16.64,
+      "mae": 13.54,
+      "phm_score": 507.7
+    },
+    {
+      "dataset": "FD003",
+      "model": "random_forest",
+      "engines": 100,
+      "rmse": 12.89,
+      "mae": 9.2,
+      "phm_score": 324.2
+    },
+    {
+      "dataset": "FD003",
+      "model": "gradient_boosting",
+      "engines": 100,
+      "rmse": 12.33,
+      "mae": 8.65,
+      "phm_score": 264.0
+    },
+    {
+      "dataset": "FD004",
+      "model": "linear",
+      "engines": 248,
+      "rmse": 19.1,
+      "mae": 14.99,
+      "phm_score": 1898.0
+    },
+    {
+      "dataset": "FD004",
+      "model": "random_forest",
+      "engines": 248,
+      "rmse": 14.21,
+      "mae": 10.02,
+      "phm_score": 966.9
+    },
+    {
+      "dataset": "FD004",
+      "model": "gradient_boosting",
+      "engines": 248,
+      "rmse": 12.89,
+      "mae": 8.8,
+      "phm_score": 687.9
+    }
+  ],
+  "maintenance": [
+    {
+      "dataset": "FD001",
+      "strategy": "Fixed interval (128 cycles)",
+      "engines": 20,
+      "failures": 0,
+      "avg_wasted_cycles": 84.0,
+      "life_used_pct": 60.4
+    },
+    {
+      "dataset": "FD001",
+      "strategy": "Predictive (RUL <= 30, check every 10)",
+      "engines": 20,
+      "failures": 0,
+      "avg_wasted_cycles": 21.1,
+      "life_used_pct": 90.1
+    },
+    {
+      "dataset": "FD002",
+      "strategy": "Fixed interval (128 cycles)",
+      "engines": 52,
+      "failures": 0,
+      "avg_wasted_cycles": 74.9,
+      "life_used_pct": 63.1
+    },
+    {
+      "dataset": "FD002",
+      "strategy": "Predictive (RUL <= 30, check every 10)",
+      "engines": 52,
+      "failures": 0,
+      "avg_wasted_cycles": 21.4,
+      "life_used_pct": 89.5
+    },
+    {
+      "dataset": "FD003",
+      "strategy": "Fixed interval (145 cycles)",
+      "engines": 20,
+      "failures": 0,
+      "avg_wasted_cycles": 99.7,
+      "life_used_pct": 59.3
+    },
+    {
+      "dataset": "FD003",
+      "strategy": "Predictive (RUL <= 30, check every 10)",
+      "engines": 20,
+      "failures": 0,
+      "avg_wasted_cycles": 23.1,
+      "life_used_pct": 90.5
+    },
+    {
+      "dataset": "FD004",
+      "strategy": "Fixed interval (128 cycles)",
+      "engines": 49,
+      "failures": 0,
+      "avg_wasted_cycles": 116.9,
+      "life_used_pct": 52.3
+    },
+    {
+      "dataset": "FD004",
+      "strategy": "Predictive (RUL <= 30, check every 10)",
+      "engines": 49,
+      "failures": 0,
+      "avg_wasted_cycles": 21.9,
+      "life_used_pct": 91.1
+    }
+  ],
+  "threshold": 30,
+  "inspection_interval": 10
+}
